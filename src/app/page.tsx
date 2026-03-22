@@ -5,7 +5,6 @@ import PillarsSection from "@/components/PillarsSection";
 import HowItWorksSection from "@/components/HowItWorksSection";
 import CaseStudiesSection from "@/components/CaseStudiesSection";
 import TechStackSection from "@/components/TechStackSection";
-import LeadCaptureSection from "@/components/LeadCaptureSection";
 import FinalCTASection from "@/components/FinalCTASection";
 import Footer from "@/components/Footer";
 
